@@ -1,0 +1,12 @@
+{
+  "name": "birmingham-smiles-redesign",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i src/input.css -o dist/tailwind.css --minify",
+    "watch": "tailwindcss -i src/input.css -o dist/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.11",
+    "tailwindcss": "^4.1.11"
+  }
+}
